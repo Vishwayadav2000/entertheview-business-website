@@ -92,6 +92,7 @@
             <div class="section-heading">
                 <p class="eyebrow">HOW WE HELP</p>
                 <h2>What We Do</h2>
+
                 <p class="section-description">
                     Practical operational support designed for growing businesses.
                 </p>
@@ -166,26 +167,48 @@
                 </div>
 
 
-                <!-- Updated Contact Form -->
-                <form action="https://formsubmit.co/vishwa@entertheviewai.in"
+                <!-- Web3Forms Contact Form -->
+                <form action="https://api.web3forms.com/submit"
                       method="POST"
                       class="contact-form">
 
-                    <input type="hidden" name="_subject"
+                    <!-- Web3Forms Access Key -->
+                    <input type="hidden"
+                           name="access_key"
+                           value="4eecf4cc-8196-4f46-a099-dac1c7f0557e">
+
+                    <!-- Email Subject -->
+                    <input type="hidden"
+                           name="subject"
                            value="New Business Enquiry - Enter The View AI">
 
-                    <input type="hidden" name="_template" value="table">
+                    <input type="hidden"
+                           name="from_name"
+                           value="Enter The View AI">
+
+                    <!-- Spam Protection -->
+                    <input type="checkbox"
+                           name="botcheck"
+                           style="display:none;">
 
                     <label for="name">Your Name</label>
-                    <input type="text" id="name" name="name"
-                           placeholder="Enter your name" required>
+                    <input type="text"
+                           id="name"
+                           name="name"
+                           placeholder="Enter your name"
+                           required>
 
                     <label for="email">Business Email</label>
-                    <input type="email" id="email" name="email"
-                           placeholder="you@company.com" required>
+                    <input type="email"
+                           id="email"
+                           name="email"
+                           placeholder="you@company.com"
+                           required>
 
                     <label for="company">Company Name</label>
-                    <input type="text" id="company" name="company"
+                    <input type="text"
+                           id="company"
+                           name="company"
                            placeholder="Your company">
 
                     <label for="service">What do you need help with?</label>
@@ -199,9 +222,11 @@
                     </select>
 
                     <label for="message">Tell us about your requirements</label>
-                    <textarea id="message" name="message"
+                    <textarea id="message"
+                              name="message"
                               placeholder="How can we help your business?"
-                              rows="4" required></textarea>
+                              rows="4"
+                              required></textarea>
 
                     <button type="submit" class="primary-button">
                         Send Enquiry →
@@ -219,7 +244,11 @@
     <footer>
         <div class="footer-content">
             <a href="#home" class="logo">ENTER THE VIEW <span>AI.</span></a>
-            <p>Building better customer experiences through smarter operations.</p>
+
+            <p>
+                Building better customer experiences through smarter operations.
+            </p>
+
             <p class="copyright">
                 © <span id="year"></span> Enter The View AI. All rights reserved.
             </p>
@@ -227,5 +256,6 @@
     </footer>
 
     <script src="script.js"></script>
+
 </body>
 </html>
