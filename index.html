@@ -1,0 +1,235 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Enter The View AI helps growing businesses streamline customer onboarding, support operations and customer success.">
+    <title>Enter The View AI | Customer Success & Operations</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <a href="#home" class="logo">ENTER THE VIEW <span>AI.</span></a>
+
+        <nav>
+            <a href="#about">About Us</a>
+            <a href="#services">What We Do</a>
+            <a href="#contact" class="nav-button">Let's Talk</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">YOUR CUSTOMER SUCCESS PARTNER</p>
+
+                <h1>
+                    Customer Success.<br>
+                    Smarter Operations.<br>
+                    Better Growth.
+                </h1>
+
+                <p class="hero-description">
+                    We help growing businesses simplify customer onboarding,
+                    streamline support operations and build better customer experiences.
+                </p>
+
+                <a href="#contact" class="primary-button">
+                    Let's Work Together →
+                </a>
+            </div>
+
+            <div class="hero-decoration">
+                <div class="glow glow-one"></div>
+                <div class="glow glow-two"></div>
+                <div class="hero-circle">EV</div>
+            </div>
+        </section>
+
+
+        <!-- About Us -->
+        <section class="section about" id="about">
+            <div class="section-heading">
+                <p class="eyebrow">GET TO KNOW US</p>
+                <h2>About Us</h2>
+            </div>
+
+            <div class="about-content">
+                <h3>
+                    Making business operations simpler,
+                    so companies can focus on growth.
+                </h3>
+
+                <p>
+                    Enter The View AI is a technology-enabled business
+                    operations partner helping growing companies build
+                    better customer experiences.
+                </p>
+
+                <p>
+                    We work with businesses to simplify processes,
+                    improve customer onboarding, manage support operations
+                    and create structured customer success workflows.
+                </p>
+
+                <p>
+                    Our approach combines operational expertise,
+                    technology and data to help businesses work smarter
+                    and serve their customers better.
+                </p>
+            </div>
+        </section>
+
+
+        <!-- Services -->
+        <section class="section services" id="services">
+            <div class="section-heading">
+                <p class="eyebrow">HOW WE HELP</p>
+                <h2>What We Do</h2>
+                <p class="section-description">
+                    Practical operational support designed for growing businesses.
+                </p>
+            </div>
+
+            <div class="service-grid">
+
+                <div class="service-card">
+                    <span class="service-number">01</span>
+                    <h3>Customer Onboarding</h3>
+                    <p>
+                        Simplifying customer onboarding through structured
+                        workflows, implementation support and process improvement.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <span class="service-number">02</span>
+                    <h3>Customer Support Operations</h3>
+                    <p>
+                        Streamlining ticket management, support processes,
+                        escalation workflows and customer communication.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <span class="service-number">03</span>
+                    <h3>Documentation & SOPs</h3>
+                    <p>
+                        Creating structured documentation, knowledge bases,
+                        standard operating procedures and support resources.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <span class="service-number">04</span>
+                    <h3>Customer Success Analytics</h3>
+                    <p>
+                        Helping businesses monitor customer engagement,
+                        product adoption, customer health and operational performance.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- Contact -->
+        <section class="contact-section" id="contact">
+            <div class="contact-content">
+
+                <div class="contact-intro">
+                    <p class="eyebrow">LET'S CONNECT</p>
+
+                    <h2>
+                        Got a question?<br>
+                        Let's talk.
+                    </h2>
+
+                    <p>
+                        Looking to improve your customer operations?
+                        Tell us about your business and let's explore
+                        how we can work together.
+                    </p>
+
+                    <div class="contact-email">
+                        <span>EMAIL US</span>
+                        <a href="mailto:vishwa@entertheviewai.in">
+                            vishwa@entertheviewai.in
+                        </a>
+                    </div>
+                </div>
+
+
+                <form name="client-enquiry"
+                      method="POST"
+                      data-netlify="true"
+                      netlify-honeypot="bot-field"
+                      class="contact-form">
+
+                    <input type="hidden" name="form-name" value="client-enquiry">
+
+                    <p class="hidden-field">
+                        <label>Don't fill this out:
+                            <input name="bot-field">
+                        </label>
+                    </p>
+
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name"
+                           placeholder="Enter your name" required>
+
+                    <label for="email">Business Email</label>
+                    <input type="email" id="email" name="email"
+                           placeholder="you@company.com" required>
+
+                    <label for="company">Company Name</label>
+                    <input type="text" id="company" name="company"
+                           placeholder="Your company">
+
+                    <label for="service">What do you need help with?</label>
+                    <select id="service" name="service" required>
+                        <option value="">Select a service</option>
+                        <option>Customer Onboarding</option>
+                        <option>Customer Support Operations</option>
+                        <option>Documentation & SOPs</option>
+                        <option>Customer Success Analytics</option>
+                        <option>Other</option>
+                    </select>
+
+                    <label for="message">Tell us about your requirements</label>
+                    <textarea id="message" name="message"
+                              placeholder="How can we help your business?"
+                              rows="4" required></textarea>
+
+                    <button type="submit" class="primary-button">
+                        Send Enquiry →
+                    </button>
+
+                </form>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <a href="#home" class="logo">ENTER THE VIEW <span>AI.</span></a>
+            <p>Building better customer experiences through smarter operations.</p>
+            <p class="copyright">
+                © <span id="year"></span> Enter The View AI. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
